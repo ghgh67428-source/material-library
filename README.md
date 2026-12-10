@@ -1,5 +1,9 @@
 # material-library
 
+新增效果图索引：`visual-index.html`，分为效果图与摄影图，支持关键词、项目类型、空间类型筛选。当前为框架，尚未收录图像。
+
+后续在 `data/visual-index.json` 的 `items` 中增加记录：必填 `id`、`title`、`type`（`render` 或 `photo`）；图片路径使用 `thumbnail`、`image`，其余字段为 `project`、`projectType`、`spaceType`、`tags`（数组）、`year`、`author`、`description`、`sourceUrl`。路径相对于索引页面；图片随数据增量提交，保留作者与来源。
+
 更新：2026-11-27。网站地址：https://ghgh67428-source.github.io/material-library/
 
 - 312 项材料条目，其中 130 项配有应用实景，覆盖 10 个分类。

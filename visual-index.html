@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2ec">
+  <meta name="description" content="建筑、室内与景观的效果图及摄影图索引。">
+  <title>效果图索引 · 检索库</title>
+  <link rel="stylesheet" href="./styles.css?v=7">
+  <link rel="stylesheet" href="./visual-index.css?v=1">
+  <script src="./visual-index.js?v=1" defer></script>
+</head>
+<body class="visual-index">
+  <header class="site-header">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>检索库</a>
+    <nav class="sections" aria-label="检索板块">
+      <a href="./">材质检索</a><a href="./?section=plants">植物检索</a><a href="./visual-index.html" aria-current="page">效果图索引</a>
+    </nav>
+  </header>
+  <div class="workspace">
+    <aside class="sidebar" aria-labelledby="visual-nav-title">
+      <h2 id="visual-nav-title">图像分类</h2>
+      <nav class="visual-types" aria-label="图像分类">
+        <a href="?type=all" data-type="all" aria-current="page"><span>全部图像</span><span data-count="all">0</span></a>
+        <a href="?type=render" data-type="render"><span>效果图</span><span data-count="render">0</span></a>
+        <a href="?type=photo" data-type="photo"><span>摄影图</span><span data-count="photo">0</span></a>
+      </nav>
+      <p class="index-sidebar-note">从设计表达，到建成实景。<br>按图像类型与空间场景查找参考。</p>
+    </aside>
+    <main>
+      <div class="intro">
+        <div><p class="index-eyebrow">建筑 · 室内 · 景观</p><h1>效果图索引</h1><p>看设计如何表达，也看空间如何落地。</p></div>
+        <div class="search" role="search"><span class="search-icon" aria-hidden="true"></span><input id="visual-search" type="search" aria-label="搜索图像" placeholder="搜索项目、空间、风格或作者…" autocomplete="off"></div>
+      </div>
+      <section class="index-portals" aria-label="两大图像板块">
+        <a class="index-portal render-portal" href="?type=render" data-type="render">
+          <div class="portal-art" aria-hidden="true"><svg viewBox="0 0 480 180" fill="none"><path d="M58 149 237 58 420 149M126 114V59L237 12l112 47v55M126 59l111 48 112-48M237 107v59M161 75v55M198 91v57M275 91v57M312 75v55M58 149h362"/><path d="M96 165h288M237 12v95" stroke-dasharray="4 5"/></svg><span>设计表达</span></div>
+          <div class="portal-copy"><div class="portal-heading"><h2>效果图</h2><span data-summary="render">待收录</span></div><p>构图、光影、氛围与材质表达，查找设计阶段的视觉参考。</p><span class="portal-link">浏览效果图</span></div>
+        </a>
+        <a class="index-portal photo-portal" href="?type=photo" data-type="photo">
+          <div class="portal-art" aria-hidden="true"><svg viewBox="0 0 480 180" fill="none"><path d="M93 151V31h293v120H93ZM118 131V52h118v79M257 52h103v79H257ZM93 151h293M160 52v79M286 52v79M257 91h103M119 131l48-29 69 29"/><path d="m26 169 67-18M386 151l67 18M177 31V14h123v17"/><circle cx="321" cy="72" r="11"/></svg><span>建成记录</span></div>
+          <div class="portal-copy"><div class="portal-heading"><h2>摄影图</h2><span data-summary="photo">待收录</span></div><p>真实空间、材料细节与使用场景，查找建成项目的实景参考。</p><span class="portal-link">浏览摄影图</span></div>
+        </a>
+      </section>
+      <section class="index-collection" aria-labelledby="visual-results-title">
+        <div class="index-toolbar">
+          <div class="index-tabs" role="group" aria-label="浏览图像类型"><button type="button" data-type="all" aria-pressed="true">全部图像</button><button type="button" data-type="render" aria-pressed="false">效果图</button><button type="button" data-type="photo" aria-pressed="false">摄影图</button></div>
+          <div class="index-filters"><select id="visual-project" aria-label="项目类型"><option value="">全部项目类型</option></select><select id="visual-space" aria-label="空间类型"><option value="">全部空间类型</option></select><button id="visual-clear" type="button" disabled>清除筛选</button></div>
+        </div>
+        <div class="results-header"><h2 id="visual-results-title">全部图像</h2><p id="visual-result-count" role="status">正在加载…</p></div>
+        <div class="visual-grid" id="visual-grid"></div>
+        <div class="index-empty" id="visual-empty" hidden><span class="empty-frame" aria-hidden="true"></span><h3 id="visual-empty-title">图像索引已就位</h3><p id="visual-empty-description">后续收录的效果图与摄影图将在这里展示，可按项目、空间和关键词查找。</p></div>
+      </section>
+      <noscript><p>请启用 JavaScript 查看图像索引。</p></noscript>
+    </main>
+  </div>
+  <dialog id="visual-detail" aria-labelledby="visual-detail-title"><div class="visual-detail-layout"><figure><img id="visual-detail-image" alt=""><figcaption id="visual-credit"></figcaption></figure><div><p id="visual-detail-type" class="index-eyebrow"></p><h2 id="visual-detail-title"></h2><p id="visual-detail-description"></p><dl id="visual-detail-properties"></dl><a id="visual-source" target="_blank" rel="noopener noreferrer" hidden>查看项目来源</a></div></div><form method="dialog"><button class="close" aria-label="关闭图像详情">×</button></form></dialog>
+</body>
+</html>

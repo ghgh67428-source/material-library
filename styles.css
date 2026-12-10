@@ -283,3 +283,6 @@ body:has(dialog[open]) { overflow: hidden; }
   .card { transition: none; }
   .card:hover { transform: none; }
 }
+@media (max-width: 600px) {
+  .site-header { height: auto; min-height: 64px; flex-wrap: wrap; gap: 8px; padding-block: 10px; }
+}
